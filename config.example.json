@@ -1,0 +1,5 @@
+{
+  "_help": "Copy to config.json to change these. ~ means your home folder. -Install copies this file next to the installed script.",
+  "clips_dir": "~/GTA6-Clips",
+  "protect": ["~/projects", "~/Documents"]
+}
